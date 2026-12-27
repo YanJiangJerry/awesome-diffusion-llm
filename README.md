@@ -59,6 +59,9 @@ The field is evolving quickly, and this list is a living document. **We welcome 
 **Soft-Masked Diffusion Language Models**   
 2025-10-20, [Paper](https://arxiv.org/abs/2510.17206)
 
+**Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training**  
+2026-12-22, [Paper](https://arxiv.org/abs/2612.37545), [Official website](https://basil.rhinelab.ai)
+
 ### Continuous DLM
 
 **DLM-One: Diffusion Language Models for One-Step Sequence Generation**   
@@ -66,6 +69,9 @@ The field is evolving quickly, and this list is a living document. **We welcome 
 
 **Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner**       
 2025-10-03, [Paper](https://arxiv.org/abs/2510.03206)
+
+**Spherical Brownian Diffusion for Language Modeling**  
+2026-10-26, [Paper](https://arxiv.org/abs/2610.35101), Accepted by ICLR 2027
 
 
 ### Autoregressive vs. Diffusion LLMs
@@ -172,6 +178,9 @@ The field is evolving quickly, and this list is a living document. **We welcome 
 **KLASS: KL-Guided Fast Inference in Masked Diffusion Models**   
 2025-11-07, [Paper](https://arxiv.org/abs/2511.05664)
 
+**Fixed-Point Masked Generative Modeling**  
+2026-05-29, [Paper](https://arxiv.org/abs/2605.31215), Accepted by NeurIPS 2026
+
 ## Training Method
 **d1: Scaling Reasoning in Diffusion Large Language Models via Reinforcement Learning**  
 2025-4-16, [Paper](https://arxiv.org/abs/2504.12216)
@@ -211,6 +220,9 @@ The field is evolving quickly, and this list is a living document. **We welcome 
 
 **Blockwise SFT for Diffusion Language Models: Reconciling Bidirectional Attention and Autoregressive Decoding**      
 2025-10-23, [Paper](https://arxiv.org/abs/2508.19529)
+
+**Temporal Self-Distillation: Faster Inference in Discrete Diffusion Language Models**  
+2026-09-14, [Paper](https://arxiv.org/abs/2609.15177), Accepted by ICLR 2027
 
 
 ## Multimodal Model
